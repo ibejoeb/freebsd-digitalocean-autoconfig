@@ -1,0 +1,50 @@
+{
+  "droplet_id": 123456789,
+  "hostname": "bastion.example.net",
+  "auth_key": "REDACTED_PLACEHOLDER",
+  "region": "nyc1",
+  "interfaces": {
+    "private": [
+      {
+        "ipv4": {
+          "ip_address": "10.20.30.40",
+          "netmask": "255.255.0.0",
+          "gateway": "10.20.0.1"
+        },
+        "mac": "aa:bb:cc:dd:ee:ff",
+        "type": "private"
+      }
+    ],
+    "public": [
+      {
+        "ipv4": {
+          "ip_address": "203.0.113.10",
+          "netmask": "255.255.240.0",
+          "gateway": "203.0.113.1"
+        },
+        "ipv6": {
+          "ip_address": "2001:db8:abcd:1000::10",
+          "cidr": 64,
+          "gateway": "2001:db8:abcd:1000::1"
+        },
+        "anchor_ipv4": {
+          "ip_address": "10.10.0.10",
+          "netmask": "255.255.0.0",
+          "gateway": "10.10.0.1"
+        },
+        "mac": "11:22:33:44:55:66",
+        "type": "public"
+      }
+    ]
+  },
+  "floating_ip": {
+    "ipv4": { "active": true, "ip_address": "203.0.113.99" },
+    "ipv6": { "active": true, "ip_address": "2001:db8:abcd:1000::99" }
+  },
+  "reserved_ip": {
+    "ipv4": { "active": true, "ip_address": "203.0.113.99" },
+    "ipv6": { "active": true, "ip_address": "2001:db8:abcd:1000::99" }
+  },
+  "dns": { "nameservers": ["203.0.113.53", "203.0.113.54"] },
+  "features": { "dhcp_enabled": false, "vpc_peering_enabled": false }
+}
